@@ -1,0 +1,9 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    { "name": "Debug in Chrome (ng serve)", "type": "chrome", "request": "launch",
+      "url": "http://localhost:4200", "webRoot": "${workspaceFolder}", "preLaunchTask": "ng serve" },
+    { "name": "Debug in Edge (ng serve)", "type": "msedge", "request": "launch",
+      "url": "http://localhost:4200", "webRoot": "${workspaceFolder}", "preLaunchTask": "ng serve" }
+  ]
+}

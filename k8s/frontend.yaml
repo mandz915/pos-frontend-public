@@ -1,0 +1,32 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: frontend, namespace: pos}
+spec:
+  replicas: 1
+  selector: {matchLabels: {app: frontend}}
+  template:
+    metadata: {labels: {app: frontend}}
+    spec:
+      containers:
+        - name: web
+          image: "localhost:5000/pos/frontend:${TAG}"
+          ports: [{containerPort: 80}]
+          resources: {limits: {memory: 128Mi}}
+---
+apiVersion: v1
+kind: Service
+metadata: {name: frontend, namespace: pos}
+spec:
+  selector: {app: frontend}
+  ports: [{port: 80}]
+---
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata: {name: frontend, namespace: pos}
+spec:
+  rules:
+    - http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend: {service: {name: frontend, port: {number: 80}}}

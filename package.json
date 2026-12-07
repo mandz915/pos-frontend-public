@@ -1,0 +1,40 @@
+{
+  "name": "pos-frontend",
+  "version": "0.1.0",
+  "scripts": {
+    "ng": "ng",
+    "start": "ng serve --proxy-config proxy.conf.json",
+    "build": "ng build",
+    "test": "ng test",
+    "e2e": "playwright test",
+    "e2e:install": "playwright install chromium"
+  },
+  "private": true,
+  "dependencies": {
+    "@angular/animations": "^22.3.0",
+    "@angular/cdk": "^22.3.0",
+    "@angular/common": "^22.0.0",
+    "@angular/compiler": "^22.0.0",
+    "@angular/core": "^22.0.0",
+    "@angular/forms": "^22.0.0",
+    "@angular/platform-browser": "^22.0.0",
+    "@angular/router": "^22.0.0",
+    "@primeuix/themes": "^1.2.0",
+    "@zxing/browser": "^0.2.1",
+    "@zxing/library": "^0.23.0",
+    "primeicons": "^7.0.0",
+    "primeng": "^22.1.6",
+    "rxjs": "~7.8.0",
+    "tslib": "^2.8.0",
+    "zone.js": "~0.15.0"
+  },
+  "devDependencies": {
+    "@angular/build": "^22.0.0",
+    "@angular/cli": "^22.0.0",
+    "@angular/compiler-cli": "^22.0.0",
+    "@playwright/test": "^1.54.0",
+    "jsdom": "^27.1.0",
+    "typescript": "~6.0.0",
+    "vitest": "^4.0.8"
+  }
+}

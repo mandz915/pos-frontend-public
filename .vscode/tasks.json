@@ -1,0 +1,51 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "npm install",
+      "type": "shell",
+      "command": "npm install",
+      "problemMatcher": []
+    },
+    {
+      "label": "ng serve",
+      "type": "shell",
+      "command": "npm start",
+      "isBackground": true,
+      "problemMatcher": {
+        "owner": "typescript",
+        "pattern": "$tsc",
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": "Application bundle generation",
+          "endsPattern": "(Local:|bundle generation (complete|failed))"
+        }
+      }
+    },
+    {
+      "label": "ng test",
+      "type": "shell",
+      "command": "npm test",
+      "problemMatcher": []
+    },
+    {
+      "label": "ng build",
+      "type": "shell",
+      "command": "npm run build",
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "playwright e2e",
+      "type": "shell",
+      "command": "npm run e2e",
+      "problemMatcher": []
+    },
+    {
+      "label": "playwright install browsers",
+      "type": "shell",
+      "command": "npm run e2e:install",
+      "problemMatcher": []
+    }
+  ]
+}
